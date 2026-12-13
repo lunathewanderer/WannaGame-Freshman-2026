@@ -10,13 +10,13 @@ Bài này cho chúng ta một file `memory.dmp`. Đầu tiên chúng ta sẽ qu�
 
 Ta thấy có một file `.rar` lạ trong `/Downloads`. Trích xuất nó với `vol -f memory.dmp windows.dumpfiles --virtaddr 0xd902a03613a0`
 
-<img width="437" height="23" alt="image-11" src="https://github.com/user-attachments/assets/0bb10e8f-9ffc-4cfa-851e-5779cfeba171" />
-
 Trong file RAR, chúng ta có `flag.txt` nhưng nó cần mật khẩu, cùng với dòng gợi ý "You need "DB Browser for SQLite" to solve this challenge."
+
+<img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/19fd9d97-ba9e-4f4e-8e65-3850168bc834" />
 
 <img width="1177" height="165" alt="image" src="https://github.com/user-attachments/assets/d4c4eccc-4484-4cee-a05f-7249dd52d049" />
 
-Đề bài có nhắc đến "The password is shared via a website", nên chúng ta sẽ cần sử dụng DB Browser for SQLite để tra lịch sử tìm kiếm trong file database.
+Và đề bài có nhắc đến "The password is shared via a website", nên chúng ta sẽ cần sử dụng DB Browser for SQLite để tra lịch sử tìm kiếm trong file database.
 
 Khi xem các process bằng `windows.pstree` ta có thể thấy người dùng đã dùng trình duyệt Microsoft Edge.
 
