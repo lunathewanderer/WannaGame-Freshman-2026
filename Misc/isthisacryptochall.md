@@ -24,7 +24,7 @@ File ZIP này thật ra là một file PNG nên ta đổi đuôi file thử. Ta 
 
 <img width="804" height="720" alt="6d616769635f6279746573" src="https://github.com/user-attachments/assets/34b651db-ebf6-4428-915a-3dd18e90c881" />
 
-Cả 2 ảnh đều là ảnh RGBA và các điểm ảnh có vẻ bị lộn xộn. Đoạn này thì bạn `lun` team mình bảo là có idea là XOR 2 ảnh lại vói nhau. Vì 2 ảnh này là RGBA nên ta chỉ XOR các kênh màu RGB, nếu để cả 2 ảnh RGBA XOR với nhau thì `A ^ A = 0` và ảnh sẽ bị mất màu. Script solve của `lun`:
+Cả 2 ảnh đều là ảnh RGBA và các điểm ảnh có vẻ bị lộn xộn. Đoạn này thì bạn `lun` team mình bảo là có idea là XOR 2 ảnh lại với nhau. Vì 2 ảnh này là RGBA nên ta chỉ XOR các kênh màu RGB, nếu để cả 2 ảnh RGBA XOR với nhau thì `A ^ A = 0` và ảnh sẽ bị mất màu. Script solve của `lun`:
 
 ```py
 from PIL import Image
