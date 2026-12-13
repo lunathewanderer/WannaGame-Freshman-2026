@@ -9,3 +9,4 @@ Giải này mình đánh cùng với team mình UIT-AncungbaTuyet :) Cá nhân m
 
 - Misc
   - Welcome to the Rice Field (First Blood)
+  - is this a crypto chall? (làm sau giải cùng với team của mình)
