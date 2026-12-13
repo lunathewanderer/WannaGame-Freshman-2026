@@ -6,6 +6,7 @@ Giải này mình đánh cùng với team mình UIT-AncungbaTuyet :) Cá nhân m
   - Log Log Log (First Blood)
   - Suspicious Transfer
   - Classified Document (bài này mình làm sau giải)
+  - waiter!!! waiter!!! there's a horse in my soup!!! (bài này mình làm sau giải)
 
 - Misc
   - Welcome to the Rice Field (First Blood)
