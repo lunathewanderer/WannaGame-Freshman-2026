@@ -12,7 +12,9 @@ Ta thấy có một file `.rar` lạ trong `/Downloads`. Trích xuất nó với
 
 <img width="437" height="23" alt="image-11" src="https://github.com/user-attachments/assets/0bb10e8f-9ffc-4cfa-851e-5779cfeba171" />
 
-Chúng ta có `flag.txt` nhưng nó cần mật khẩu, cùng với dòng gợi ý "You need "DB Browser for SQLite" to solve this challenge."
+Trong file RAR, chúng ta có `flag.txt` nhưng nó cần mật khẩu, cùng với dòng gợi ý "You need "DB Browser for SQLite" to solve this challenge."
+
+<img width="1177" height="165" alt="image" src="https://github.com/user-attachments/assets/d4c4eccc-4484-4cee-a05f-7249dd52d049" />
 
 Đề bài có nhắc đến "The password is shared via a website", nên chúng ta sẽ cần sử dụng DB Browser for SQLite để tra lịch sử tìm kiếm trong file database.
 
