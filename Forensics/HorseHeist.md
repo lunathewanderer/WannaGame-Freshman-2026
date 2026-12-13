@@ -14,11 +14,19 @@ Export thử các files đó để inspect thì ta thấy `tmp/revshell.sh` đư
 
 Trong giải thì mình đã nhầm về chức năng của cái script này nên không progress được. Script này thật ra được dùng để decrypt `msg` bằng cách đưa nó lần lượt qua base64 và aes-128-ecb (với key là md5 của `helloguysitsmehorsehorse`, và aes-ecb không cần iv). Sau đó thì reverse shell này đã bị xóa, nhưng mình đã nắm được logic và có thể vận dụng nó để tái hiện decryption của `msg`. 
 
-Nhưng mà `msg` nằm ở đâu?
+Nhưng mà `msg` nằm ở đâu? Author có gợi ý là: "Can you recover the reverse shell traffic somehow and know what the hacker ran on the system?" Ta tiếp tục inspect các files được uploaded ở HTTP traffic thì có thấy đoạn này.
+
+<img width="959" height="272" alt="image" src="https://github.com/user-attachments/assets/428c064a-7a67-4874-a9d1-2f95dc363f09" />
+
+Ta thấy có một cronjob được tạo, `ncat` kết nối với port 9999. Và `ncat` thường dùng với TCP, và đúng là có rất nhiều TCP traffic tới port 9999.
+
+<img width="959" height="566" alt="image" src="https://github.com/user-attachments/assets/3bb4dfca-5f38-4db8-b4fc-b22b8a459a24" />
+
+Khi follow TCP stream thì mình có thấy rất nhiều đoạn base64 khá sus. Đây thực ra là dữ liệu được mã hóa send từ client đến server, được giải mã bằng revshell để command được pass vào, sau đó mã hóa lại respond và gửi lại về máy client.
 
 <img width="959" height="565" alt="image" src="https://github.com/user-attachments/assets/c94df5b8-e026-43f4-8675-db48949090e9" />
 
-Khi follow TCP stream thì mình có thấy rất nhiều đoạn base64 khá sus. Tuy nhiên vì lúc đó mình không hiểu đúng logic nên mình cũng chỉ đơn thuần base64 thôi thì không ra kết quả gì. Sau khi apply thêm AES Decrypt thì mình mới recover được các fragment của `msg` 
+Tuy nhiên vì lúc đó mình không hiểu đúng logic nên mình cũng chỉ đơn thuần base64 thôi thì không ra kết quả gì. Sau khi apply thêm AES Decrypt thì mình mới recover được các fragment của các `msg` 
 
 <img width="601" height="378" alt="image" src="https://github.com/user-attachments/assets/80f54f69-3268-4248-931e-0dc6a7660a58" />
 
