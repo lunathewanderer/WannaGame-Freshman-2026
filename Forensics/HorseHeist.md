@@ -26,7 +26,7 @@ Khi follow TCP stream thì mình có thấy rất nhiều đoạn base64 khá su
 
 <img width="959" height="565" alt="image" src="https://github.com/user-attachments/assets/c94df5b8-e026-43f4-8675-db48949090e9" />
 
-Tuy nhiên vì lúc đó mình không hiểu đúng logic nên mình cũng chỉ đơn thuần base64 thôi thì không ra kết quả gì. Sau khi apply thêm AES Decrypt thì mình mới recover được các fragment của các `msg` 
+Tuy nhiên vì lúc đó mình không hiểu đúng logic nên mình cũng chỉ đơn thuần base64 decode thôi thì không ra kết quả gì. Sau khi apply thêm AES Decrypt thì mình mới recover được các fragment của các `msg` 
 
 <img width="601" height="378" alt="image" src="https://github.com/user-attachments/assets/80f54f69-3268-4248-931e-0dc6a7660a58" />
 
